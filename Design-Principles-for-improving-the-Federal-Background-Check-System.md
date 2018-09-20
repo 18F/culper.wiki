@@ -1,4 +1,4 @@
-# Design Principles for a better Federal Background Check System 
+# Design Principles for improving the Federal Background Check System 
 reduce errors, reduce helpdesk calls, reduce bottlenecks, increase trust and transparency with the process
 
 ### Digestible Content
