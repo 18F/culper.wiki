@@ -8,7 +8,7 @@ With over 3.4 million clearance holders between federal and industry employees t
 
 Pendleton employed a user-centered design approach leveraging key principles from the [U.S. Digital Services Playbook](https://playbook.cio.gov/#plays_index_anchor) and was built using agile development methods to develop the application, ensuring an adaptive process that responds to emergent user needs and changing requirements.
 
-## The Problem We're Solving
+## The Problems We're Solving
 - **TIME** It takes too long for applicants to fill out the form and to be investigated.
 - **ACCURACY** Applications have too many mistakes.
 - **TRANSPARENCY** Agencies can’t see applicants’ progress in the investigation process
@@ -17,7 +17,24 @@ Pendleton employed a user-centered design approach leveraging key principles fro
 ## Goals
 
 ### Project goals:
+- Utilize a modern technology stack
+- Employ user centered design to focus product improvements on user needs
+- Successfully integrate with the larger NBIS platform for the full background investigation process
 
 ### Product goals:
+- Provide applicants a faster and more accurate tool for submitting their information for the background investigation process.
+- Speed up the overall background investigation process by seeding the investigation with accurate and well formatted data.
 
 ## Key Stakeholders and User Groups
+
+## Stakeholders
+- National Background Investigation System (NBIS)
+- Office of Personnel Mangement(OPM) 
+- Defense Security Service (DSS)
+- Defense Information Systems Agency (DISA)
+- National Background Investigation Bureau (NBIB)
+
+## User Groups
+- Applicants for varying levels of security clearances (both Federal and industry employees)
+- Government and industry agencies requesting background investigation for future or current employees
+- Investigators and adjudicators
