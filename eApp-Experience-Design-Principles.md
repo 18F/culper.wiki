@@ -27,21 +27,22 @@ Design principles are concise, specific guidelines for generating and evaluating
 				- The styling of this should adhere to print design best practices for legibility and scannability
 
 ## Validation logic
-* Errors always bubble up if I have an error on a field I should see that error in the summary or at a higher level as well.
+- Errors always bubble up if I have an error on a field I should see that error in the summary or at a higher level as well.
 
-_Fields_
-* Show validation upon exiting field being typed in, either complete or invalid. For fieldsets (like addresses), this may apply to the field set
-* Required fields that are untouched/empty show nothing, until the review page for that section (or the whole form) are hit
+- Fields
+	- Show validation upon exiting field being typed in, either complete or invalid. 
+		- For fieldsets (like addresses), this may apply to the field set
+	- Required fields that are untouched/empty show nothing, until the review page for that section (or the whole form) are hit
 
-_Subsections_
-* A subsection page should be marked as valid only after all required questions are completed.
-* A subsection page that is partially complete (with all correct responses) should not have an indicator until the review page is hit
-* A subsection page that has not been visited yet should not have an indicator until the review page is hit
-* A subsection with a field error should show an error
+- Subsections
+	- A subsection page should be marked as valid only after all required questions are completed.
+	-  A subsection page that is partially complete (with all correct responses) should not have an indicator until the review page is hit
+	- A subsection page that has not been visited yet should not have an indicator until the review page is hit
+	-  A subsection with a field error should show an error
 
-_Sections_
-* A section should show green only when all subsections and fields are fully and complete
-* If a subsection shows an error, the section above it should show an error
+- Sections
+	- A section should show green only when all subsections and fields are fully and complete
+	- If a subsection shows an error, the section above it should show an error
 
 ## A person using eApp should understand each question, what it’s asking of them and how to enter their information
 * For placeholder text in fields
