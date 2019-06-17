@@ -16,12 +16,12 @@ Pendleton employed a user-centered design approach leveraging key principles fro
 
 ## Goals
 
-### Project goals:
+### Project goals
 - Utilize a modern technology stack
 - Employ user centered design to focus product improvements on user needs
 - Successfully integrate with the larger NBIS platform for the full background investigation process
 
-### Product goals:
+### Product goals
 - Provide applicants a faster and more accurate tool for submitting their information for the background investigation process.
 - Speed up the overall background investigation process by seeding the investigation with accurate and well formatted data.
 
