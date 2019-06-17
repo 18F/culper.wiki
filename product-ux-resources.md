@@ -32,22 +32,27 @@ _Links in this doc are restricted. Reach out to @michaelccata for access._
 
 
 ## Content Review
-* eApp content reviewed/rewritten - includes rewritten questions that would require a policy change to implement ([doc](https://docs.google.com/document/d/1R_cVbgHD0MFCHq0aGvXbPHXxUmrSsGZpvnvgDRwzQBc/edit#))
-* List of questions, their help text and error text. Contains highlights and comments on things that seemed weird ([spreadsheet ](https://docs.google.com/spreadsheets/d/1AF8CtDvnQQe7EwgHXHPJNDQCC55gvPLjt3fNP9ZLZec/edit#gid=1643782187))
+- Content reviewed/rewritten - includes rewritten questions that would require a policy change to implement ([doc](https://docs.google.com/document/d/1R_cVbgHD0MFCHq0aGvXbPHXxUmrSsGZpvnvgDRwzQBc/edit#))
+- List of questions, their help text and error text. Contains highlights and comments on things that seemed weird ([spreadsheet ](https://docs.google.com/spreadsheets/d/1AF8CtDvnQQe7EwgHXHPJNDQCC55gvPLjt3fNP9ZLZec/edit#gid=1643782187))
+- Tracking spreadsheet. This sheet is used to track a comparison of content between all 3 major form types (86, 85, 85P) as well as error messages and help text. ([Spreadsheet](https://docs.google.com/spreadsheets/d/1nHJhOiQFH2k0QzQQ0HkrsllDWh6ED5yi4ytbioiLjNs/edit?usp=sharing))
+
 
 ## Usability Testing Resources
-* Templates for sprint review [folder](https://drive.google.com/drive/folders/0B7oUQRJGTX1KTDFCRGtFYUx3TWM)
-* [Example Slides](https://drive.google.com/drive/folders/0B7oUQRJGTX1KTDFCRGtFYUx3TWM)
-* [Mural](https://app.mural.co/invitation/mural/gsa6/1536701950874?sender=benjaminpeterson3332&key=b21dd888-d849-4d98-a7a9-266702dafa4d)
-* Participant [Spreadsheet](https://docs.google.com/spreadsheets/d/1k3s1MzK79XhK8KvHCT9zXxAW7CI7BGTfXWV-e6vdjRU/edit?usp=sharing) (restricted access)
+- Templates for sprint review [folder](https://drive.google.com/drive/folders/0B7oUQRJGTX1KTDFCRGtFYUx3TWM)
+- [Example Slides](https://drive.google.com/drive/folders/0B7oUQRJGTX1KTDFCRGtFYUx3TWM)
+- [Mural](https://app.mural.co/invitation/mural/gsa6/1536701950874?sender=benjaminpeterson3332&key=b21dd888-d849-4d98-a7a9-266702dafa4d)
+- Participant [Spreadsheet](https://docs.google.com/spreadsheets/d/1k3s1MzK79XhK8KvHCT9zXxAW7CI7BGTfXWV-e6vdjRU/edit?usp=sharing) (restricted access)
 
 **Testing Notes**
 In the past we’ve done a mix of usertesting.com and in person or video usability testing (roughly 5-7 users a sprint). Occasionally this has included people who use screenreaders but we have not done a large push to research this audience. Users and devices have not been part of research segmentation in the past, but its recommended that in the future there is very intentional and segment by device, usability, technical competency, contractor vs. federal hire, pc vs mac, etc.
 
+**User Acceptance Testing (UAT)**
+There has also been a substantial amount of UAT testing throughout the development process. In 2018 and 2019 OPM and the Army have done a majority of the testing. In the summer of 2019 more agencies are being brough onboard to test as part of the full Investigation Management testing process.
+
 ## Feedback collection options
 **Pilot Feedback**
-* 3 Question [form](https://docs.google.com/forms/d/1-RYVr02SOb241aQStkgMSSofXOSQ9EcF53Hefmx9VeI/edit)
+- 3 Question [form](https://docs.google.com/forms/d/1-RYVr02SOb241aQStkgMSSofXOSQ9EcF53Hefmx9VeI/edit)
 
 **Continual Qualitative Collection**
-* Rate this form/open answer feedback [form](https://docs.google.com/forms/d/1yrWUCdgdh-BYAUUPKII5hKutJUCU6eJmmN31jUCkyGo/edit)
-* A version of this form could always be attached on final page in eApp after an applicant submits their form for continued qualitative data collection and usability testers
+- Rate this form/open answer feedback [form](https://docs.google.com/forms/d/1yrWUCdgdh-BYAUUPKII5hKutJUCU6eJmmN31jUCkyGo/edit)
+- A version of this form could always be attached on final page in eApp after an applicant submits their form for continued qualitative data collection and usability testers
