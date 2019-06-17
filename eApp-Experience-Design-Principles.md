@@ -1,18 +1,16 @@
 # eApp Experience Design Principles 
+Design principles are concise, specific guidelines for generating and evaluating ideas and artifacts. The goal of these principles are to give the team a shared language to describe the product and evaluation criteria for features. This is meant to cover design principles specific to eApp, rather than general best practices.
+
 ## A person using eApp should have a consistent experience 
-_Left menu should always be visible unless viewing at mobile width_
+- Left menu should always be visible unless viewing at mobile width
+- Equivalent experience on desktop and mobile. A person should be able to accomplish the same actions on each
+- Accommodating applicants filling/reviewing the form in a non-linear order
+	- Applicant needs awareness of what section they are in 
+	- Applicant needs awareness that they can move to any page in the application at any time
+	- This principle is in acknowledgement they won’t have all the information at once so will likely fill out all they easily can in one sitting and will need to exit the form to collect/confirm more data. 
 
-_Equivalent experience on desktop and mobile. A person should be able to accomplish the same actions on each_
-
-_Accommodating applicants filling/reviewing the form in a non-linear order_
-
-
-* Applicant needs awareness of what section they are in 
-* Applicant needs awareness that they can move to any page in the application at any time
-* This principle is in acknowledgement they won’t have all the information at once so will likely fill out all they easily can in one sitting and will need to exit the form to collect/confirm more data. 
-
-_Consistent patterns_
-* Form inputs/pages act the same across the site
+- Consistent patterns_
+	- Form inputs/pages act the same across the site
 
 ## A person using eApp should Trust the application to deliver what’s expected (to applicant and reviewer)
 _User input should trigger an eApp response with constant and consistent feedback loop from eApp (see below for feedback examples)_
