@@ -9,10 +9,10 @@ With over 3.4 million clearance holders between federal and industry employees t
 Pendleton employed a user-centered design approach leveraging key principles from the [U.S. Digital Services Playbook](https://playbook.cio.gov/#plays_index_anchor) and was built using agile development methods to develop the application, ensuring an adaptive process that responds to emergent user needs and changing requirements.
 
 ## The Problem We're Solving
-- *TIME* It takes too long for applicants to fill out the form and to be investigated.
-- *ACCURACY* Applications have too many mistakes.
-- *TRANSPARENCY* Agencies can’t see applicants’ progress in the investigation process
-- *MINDSET SHIFT* Stakeholders don’t continuously improve process.
+- **TIME** It takes too long for applicants to fill out the form and to be investigated.
+- **ACCURACY** Applications have too many mistakes.
+- **TRANSPARENCY** Agencies can’t see applicants’ progress in the investigation process
+- **MINDSET SHIFT** Stakeholders don’t continuously improve process.
 
 ## Goals
 
