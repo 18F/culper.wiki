@@ -27,14 +27,14 @@ Pendleton employed a user-centered design approach leveraging key principles fro
 
 ## Key Stakeholders and User Groups
 
-## Stakeholders
+### Stakeholders
 - National Background Investigation System (NBIS)
 - Office of Personnel Mangement(OPM) 
 - Defense Security Service (DSS)
 - Defense Information Systems Agency (DISA)
 - National Background Investigation Bureau (NBIB)
 
-## User Groups
+### User Groups
 - Applicants for varying levels of security clearances (both Federal and industry employees)
 - Government and industry agencies requesting background investigation for future or current employees
 - Investigators and adjudicators
