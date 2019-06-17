@@ -45,26 +45,25 @@ Design principles are concise, specific guidelines for generating and evaluating
 	- If a subsection shows an error, the section above it should show an error
 
 ## A person using eApp should understand each question, what it’s asking of them and how to enter their information
-* For placeholder text in fields
-* “#” to indicate numbers and the amount of them required for a field
-* In text fields, the default is to leave fields blank and have supporting text as the title of the field or in the helptext
+- Questions with jargon or acronyms should define those terms in help blocks
+- In text fields, the default is to leave fields blank and have supporting text as the title of the field or in the helptext
 
-## A person using eApp should be able to fully complete the requirements of the SF-86
-* a person must be able to fill out and complete the form even if eApp flags their true information as false. (note: this doesn't happen now but maybe we need some kind of override at the end that allows submission regardless of validation errors eApp throws up)
-* Add a comment for any field (note: this doesn't happen in eApp right now. But worth considering)
+## A person using eApp should be able to fully complete the requirements of the their SF form (SF-86, SF-85, SF-85P)
+- A person must be able to fill out and complete the form even if eApp flags their true information as false. (note: this doesn't happen now but maybe we need some kind of override at the end that allows submission regardless of validation errors eApp throws up)
+- Add a comment for any field (note: this doesn't happen in eApp right now. But worth considering)
 
 ## Minimize hassle
-* Applicants should only need to fill out a particular piece of information once
-* Information should be derived, where possible
+- Applicants should only need to fill out a particular piece of information once
+-  Information should be derived, where possible
 
 # Terminology
 **Validation state**
-* Invalid
-* Complete: filled out and accurate
-* Untouched
-* Partially complete? (may be considered invalid or untouched)
+- Invalid
+- Complete: filled out and accurate
+- Untouched
+- Partially complete? (may be considered invalid or untouched)
 
 **Areas of work**
-* Section: pages in the top-level navigation
-* Subsection: pages in the second and third-level navigation
-* Field set: multiple related fields (area code, first three, and last four digits of phone number) / They can be nested (address relating to a person) / They can be nested and nested again (address relating to a person in a list of people)
+- Section: pages in the top-level navigation
+- Subsection: pages in the second and third-level navigation
+- Field set: multiple related fields (area code, first three, and last four digits of phone number) / They can be nested (address relating to a person) / They can be nested and nested again (address relating to a person in a list of people)
