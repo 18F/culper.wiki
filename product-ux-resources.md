@@ -27,7 +27,7 @@ _Links in this doc are restricted. Reach out to @michaelccata for access._
 
 ### Winter/Spring 2019 research
 - Timeline sections and restyled form components ([docs, videos](https://drive.google.com/open?id=1JFNt-gl9Rm_pMMNpnWbLO_jN3Yi2-6Dv))
-- Updtex timeline validation ([Round 1 docs, videos](https://drive.google.com/open?id=1BjdpuwmT90we_Y66jYS1XiVS2x8MmntH) [Round 2 docs, videos](https://drive.google.com/open?id=1xGoQKsrIDOADtWBQ1wjMlNBQLssohdxv))
+- Updated timeline validation ([Round 1 docs, videos](https://drive.google.com/open?id=1BjdpuwmT90we_Y66jYS1XiVS2x8MmntH))([Round 2 docs, videos](https://drive.google.com/open?id=1xGoQKsrIDOADtWBQ1wjMlNBQLssohdxv))
 - Review workflows ([docs, videos](https://drive.google.com/open?id=14-eb4CO9kYkIR2MOYBt-J0mT5efqEaBC))
 
 
