@@ -43,11 +43,11 @@ _Links in this doc are restricted. Reach out to @michaelccata for access._
 - [Mural](https://app.mural.co/invitation/mural/gsa6/1536701950874?sender=benjaminpeterson3332&key=b21dd888-d849-4d98-a7a9-266702dafa4d)
 - Participant [Spreadsheet](https://docs.google.com/spreadsheets/d/1k3s1MzK79XhK8KvHCT9zXxAW7CI7BGTfXWV-e6vdjRU/edit?usp=sharing) (restricted access)
 
-**Testing Notes**
+**Testing Notes:**
 In the past we’ve done a mix of usertesting.com and in person or video usability testing (roughly 5-7 users a sprint). Occasionally this has included people who use screenreaders but we have not done a large push to research this audience. Users and devices have not been part of research segmentation in the past, but its recommended that in the future there is very intentional and segment by device, usability, technical competency, contractor vs. federal hire, pc vs mac, etc.
 
-**User Acceptance Testing (UAT)**
-There has also been a substantial amount of UAT testing throughout the development process. In 2018 and 2019 OPM and the Army have done a majority of the testing. In the summer of 2019 more agencies are being brough onboard to test as part of the full Investigation Management testing process.
+**User Acceptance Testing (UAT):**
+There has been UAT testing conducted throughout the development process. UAT testing is less focused on the usability of the system and more focused on finding bugs or regressions in the software. This type of testing is done less frequently than usability testing. Issues or bugs found during this testing are captured and tracked in an internal NBIS tracking tool. In 2018 and 2019 OPM and the Army have done a majority of the testing. In the summer of 2019 more agencies are being onboarded to test as part of the full Investigation Management testing process.
 
 ## Feedback collection options
 **Pilot Feedback**
