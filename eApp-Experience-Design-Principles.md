@@ -9,7 +9,7 @@ Design principles are concise, specific guidelines for generating and evaluating
 	- Applicant needs awareness that they can move to any page in the application at any time
 	- This principle is in acknowledgement they won’t have all the information at once so will likely fill out all they easily can in one sitting and will need to exit the form to collect/confirm more data. 
 
-- Consistent patterns_
+- Consistent patterns
 	- Form inputs/pages act the same across the site
 
 ## A person using eApp should Trust the application to deliver what’s expected (to applicant and reviewer)
