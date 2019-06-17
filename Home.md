@@ -41,4 +41,4 @@ Pendleton employed a user-centered design approach leveraging key principles fro
 
 
 ## Development setup
-Our development setup and other engineering resources are located in this repositories README file.
+Our development setup and other engineering resources are located in this repositories [README](https://github.com/18F/e-QIP-prototype#e-qip-prototype) file.
