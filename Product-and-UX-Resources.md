@@ -47,7 +47,7 @@ _Links in this doc are restricted. Reach out to @michaelccata for access._
 In the past we’ve done a mix of usertesting.com and in person or video usability testing (roughly 5-7 users a sprint). Occasionally this has included people who use screenreaders but we have not done a large push to research this audience. Users and devices have not been part of research segmentation in the past, but its recommended that in the future there is very intentional and segment by device, usability, technical competency, contractor vs. federal hire, pc vs mac, etc.
 
 **User Acceptance Testing (UAT):**
-There has been UAT testing conducted throughout the development process. UAT testing is less focused on the usability of the system and more focused on finding bugs or regressions in the software. This type of testing is done less frequently than usability testing. Issues or bugs found during this testing are captured and tracked in an internal NBIS tracking tool. In 2018 and 2019 OPM and the Army have done a majority of the testing. In the summer of 2019 more agencies are being onboarded to test as part of the full Investigation Management testing process.
+In addition to usability testing, we've UAT testing has been conducted throughout the development process. UAT testing is less focused on the usability of the system and more focused on finding bugs or regressions in the software. This type of testing is done less frequently than usability testing. Issues or bugs found during UAT are captured and tracked in an internal NBIS tracking tool. In 2018 and 2019 OPM and the Army have done a majority of the testing. In the summer of 2019 more agencies are being onboarded to test as part of the full Investigation Management testing process.
 
 ## Feedback collection options
 **Pilot Feedback**
@@ -56,3 +56,6 @@ There has been UAT testing conducted throughout the development process. UAT tes
 **Continual Qualitative Collection**
 - Rate this form/open answer feedback [form](https://docs.google.com/forms/d/1yrWUCdgdh-BYAUUPKII5hKutJUCU6eJmmN31jUCkyGo/edit)
 - A version of this form could always be attached on final page in eApp after an applicant submits their form for continued qualitative data collection and usability testers
+
+## Development setup
+Our development setup and other engineering resources are located in this repositories README file.
