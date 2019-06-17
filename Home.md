@@ -2,7 +2,7 @@
 
 _Links in this doc are restricted. Reach out to @michaelccata for access._
 
-## Origin story
+## Origin story #3
 
 OPM was the target of a data breach between 2014 and March 2015. As a result, OPM’s Federal Investigative Service (FIS) became NBIB, National Background Investigation Bureau. A memo was issued that gave DoD (specifically DISA) responsibility to build and maintain all new NBIB IT systems. However, OPM is still responsible for existing NBIB systems. In early 2016, OPM’s CIO shop began discussions with TTS to use the Agile BPA to re-design e-QIP. DISA and PAC stakeholders were involved with the project from its inception. Mid-2016, OPM signed a tripartite IAA with TTS (and FAS AAS) to help find a great vendor to help them rebuild the applicant-facing portion of e-QIP, now known as eApp. TTS’s IAA for eApp is with OPM because NBIB didn’t yet exist when the project began, but DISA assumed product ownership for this effort in FY17. September 2017, DISA signed a second IAA with TTS to help determine the path forward to replace the agency-side portion of e-QIP that federal agency representatives use to track their personnel and contractors through the background investigation process.
 
