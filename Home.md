@@ -39,7 +39,7 @@ Take a look at our demo video for more details
 ### User Groups
 - Applicants for varying levels of security clearances (both Federal and industry employees)
 - Government and industry agencies requesting background investigation for future or current employees
-- Investigators and adjudicators
+- Investigators and adjudicators conducting the investigations
 
 
 ## Development setup
