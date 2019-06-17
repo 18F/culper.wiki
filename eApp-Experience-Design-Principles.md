@@ -13,13 +13,18 @@ Design principles are concise, specific guidelines for generating and evaluating
 	- Form inputs/pages act the same across the site
 
 ## A person using eApp should Trust the application to deliver what’s expected (to applicant and reviewer)
-_User input should trigger an eApp response with constant and consistent feedback loop from eApp (see below for feedback examples)_
-* Data is being validated accurately - Error messages should only show if content is incorrect
-* Error messages say what’s expected rather than just what’s wrong - Error messages should be proactively helpful, not just state something is wrong
-* Information is saved when expected. An applicant should never be worried that information is being lost. A person should know where and how to save at anytime. 
-* When the “Save” button is clicked to save it should save. 
-* Warn when a logout is imminent and give them the ability to save and return to their work. 
-* Know how to save and or print their completed form. The styling of this should adhere to print design best practices for legibility and scannability
+- User input should trigger an eApp response with constant and consistent feedback loop from eApp (see below for feedback examples)
+		- Data is being validated accurately
+	- Error messages should only show if content is incorrect
+	- Error messages say what’s expected rather than just what’s wrong 
+		- Error messages should be proactively helpful, not just state something is wrong
+	- Information is saved when expected. 
+		- An applicant should never be worried that information is being lost. 
+		- A person should know where and how to save at anytime. 
+			-  When the “Save” button is clicked to save it should save. 
+			-  Warn when a logout is imminent and give them the ability to save and return to their work. 
+			- Know how to save and or print their completed form. 
+				- The styling of this should adhere to print design best practices for legibility and scannability
 
 ## Validation logic
 * Errors always bubble up if I have an error on a field I should see that error in the summary or at a higher level as well.
