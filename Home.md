@@ -1,20 +1,20 @@
 # Project Pendleton
 
 ## Background
-NBIS (National Background Investigation Systems) is responsible for creating a new platform that would replace eQIP and other existing OPM systems. 18F has worked closely with NBIB (OPM) and NBIS (DISA) to replace the applicant-facing functionality of eQIP by testing and deploying a new system called eApp. Pendleton is the open source portion of eApp.
+NBIS (National Background Investigation System) is responsible for creating a new platform that would replace eQIP and other existing OPM systems to modernize the background investigation process. 18F has worked closely with NBIB (OPM) and NBIS (DISA) to replace the applicant-facing functionality of eQIP by testing and deploying a new system called eApp. Pendleton is the open source portion of eApp.
 
 ## The Product
 With over 3.4 million clearance holders between federal and industry employees the background investigation process is a large undertaking. The first step for applicants is to provide detailed personal information which will be used throughout the remainder of the investigation. On average it takes 3 weeks to complete the first step in this process. That is where Pendleton (as part of eApp) gets involved. This new system was built to accelerate the background investigation process and address the most painful part of the process for applicants, the form.
 
-Pendleton employed a user-centered design approach leveraging key principles from the <a href="https://playbook.cio.gov/#plays_index_anchor" target="_blank">U.S. Digital Services Playbook</a> and was built using agile development methods to develop the application, ensuring an adaptive process that responds to emergent user needs and changing requirements.
+Pendleton employed a user-centered design approach leveraging key principles from the <a href="https://playbook.cio.gov/#plays_index_anchor" target="_blank">U.S. Digital Services Playbook</a> and was built using agile development methods, ensuring an adaptive process that responds to emergent user needs and changing requirements.
 
-Take a look at our demo video
+Take a look at our demo video for more details
 
 ## The Problems We're Solving
-- **TIME** It takes too long for applicants to fill out the form and to be investigated.
-- **ACCURACY** Applications have too many mistakes.
-- **TRANSPARENCY** Agencies can’t see applicants’ progress in the investigation process
-- **MINDSET SHIFT** Stakeholders don’t continuously improve process.
+- **TIME** It takes too long for applicants to fill out the form and to be investigated
+- **ACCURACY** Applications have too many mistakes which slows down the investigation process
+- **TRANSPARENCY** Agencies can’t see applicants’ progress
+- **MINDSET SHIFT** Stakeholders don’t continuously improve process
 
 ## Goals
 
@@ -25,7 +25,7 @@ Take a look at our demo video
 
 ### Product goals
 - Provide applicants a faster and more accurate tool for submitting their information for the background investigation process.
-- Speed up the overall background investigation process by seeding the investigation with accurate and well formatted data.
+- Speed up the background investigation process by seeding it with accurate and well formatted data.
 
 ## Key Stakeholders and User Groups
 
