@@ -38,7 +38,7 @@ Pendleton employed a user-centered design approach leveraging key principles fro
 ### User groups
 - Applicants for varying levels of security clearances (both Federal and industry employees)
 - Government and industry agencies requesting background investigation for future or current employees
-- Investigators and adjudicators conducting the investigations
+- Investigators and adjudicators conducting background investigations
 - NBIS technology teams integrating all background investigation systems
 
 ## Our hypothesis
@@ -79,6 +79,14 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 **Improvement:** Build the new system as a responsive web application. This means that applicants can access the SF forms from any desktop or mobile device. The layout of the application will respond to each device size making it easier for applicants to the system from home, an office, or on the go using a tablet or smartphone.
 
 [GIF of mobile repsonsive screens]
+
+---
+
+**Insight:** Applicants are worried about saving their information between multiple sessions filling out their forms.
+
+**Improvement:** As applicants are filling out their forms, the system will autosave their progress. This helps to boost confidence that their information will be safe if they leave the page or sign out. 
+
+[Image of auto-save button]
 
 ### Challenge: Applications have too many mistakes which slows down the investigation process
 
