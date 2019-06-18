@@ -3,9 +3,9 @@
 ![pendleton-header](https://user-images.githubusercontent.com/4196834/59685609-59e29480-91aa-11e9-9af3-f1f7d20ee0c7.png)
 
 <p align="center">
- <img src="https://user-images.githubusercontent.com/4196834/58353969-fe88e500-7e3d-11e9-8d6a-6315b74ceaef.png" height="180">
- <img src="https://user-images.githubusercontent.com/4196834/58353970-fe88e500-7e3d-11e9-8325-2f4d3b1043ef.png" height="180">
- <img src="https://user-images.githubusercontent.com/4196834/58353971-fe88e500-7e3d-11e9-876d-318e0606906c.png" height="180">
+ <img src="https://user-images.githubusercontent.com/4196834/58353969-fe88e500-7e3d-11e9-8d6a-6315b74ceaef.png" height="200">
+ <img src="https://user-images.githubusercontent.com/4196834/58353970-fe88e500-7e3d-11e9-8325-2f4d3b1043ef.png" height="200">
+ <img src="https://user-images.githubusercontent.com/4196834/58353971-fe88e500-7e3d-11e9-876d-318e0606906c.png" height="200">
 </p>
 
 ## Background
