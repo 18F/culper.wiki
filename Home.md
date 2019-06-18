@@ -63,7 +63,7 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 **Insights and solutions from this research:** 
 
-*Insight:* Form sections were not being grouped in a logical way
+*Insight:* Form sections were not being grouped in a logical way.
 
 *Solution:* Reorganization of sections and subsections of the SF form into more intuitive and logical groupings. It also eases the applicant into the form. The first few sections are lighter weight personal details while the later sections dig deeper into more complicated situations.
 
@@ -71,9 +71,27 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 ---
 
-*Insights:* Questions were not easily understood due to jargon, acronyms, or unknown phrases
-- Applicants needed to navigate through all questions on the form, even if some weren't relavent to them
-- Paper forms or eQip was not easly accessible from devices other than a desktop computer
+*Insight:* Questions were not easily understood due to jargon, acronyms, or unknown phrases.
+
+*Solution:* Provide additional help text for certain questions within the form. These additional help sections provide clarifying definitions of jargon or government acronyms in context of each question they're applied to.
+
+[Image of help block]
+
+---
+
+*Insight:*  Applicants needed to navigate through all questions on the form, even if some weren't relavent to them
+
+*Solution:* Top level yes/no questions provide helpful branching. By answering “No” to certain questions, the following questions are hidden and the applicant can proceed to the next section. This branching ensures that the applicant only sees questions relevant to them as they are moving through the form.
+
+[GIF of question branching]
+
+---
+
+*Insight:* Paper forms or eQip was not easly accessible from devices other than a desktop computer
+
+*Solution:* Build the new system as a responsive web application. This means that applicants can access the SF forms from any desktop or mobile device. The layout of the application will respond to each device size making it easier for applicants to the system from home, an office, or on the go using a tablet or smartphone.
+
+[GIF of mobile repsonsive screens]
 
 ## Development setup
 Our development setup and other engineering resources are located in this repositories [README](https://github.com/18F/e-QIP-prototype#e-qip-prototype) file.
