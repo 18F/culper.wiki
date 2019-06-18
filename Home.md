@@ -1,6 +1,6 @@
 # Project Pendleton
 
-<img width="1201" alt="pendleton-header" src="https://user-images.githubusercontent.com/4196834/59687764-ebea9d00-91aa-11e9-91be-f164f318e0c8.png">
+<img width="1201" alt="pendleton-header" src="https://user-images.githubusercontent.com/4196834/59688840-826b8e00-91ac-11e9-83ff-4decd1a45eff.png">
 
 <p align="center">
  <img src="https://user-images.githubusercontent.com/4196834/58353969-fe88e500-7e3d-11e9-8d6a-6315b74ceaef.png" height="225">
