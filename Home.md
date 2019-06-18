@@ -61,6 +61,7 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 **Insight:** Questions are not easily understood due to jargon, acronyms, or unknown phrases.
 
 **Improvement:** Provide additional help text for certain questions within the form. These additional help sections provide clarifying definitions of jargon or government acronyms in context of each question they're applied to.
+
 <p style="text-align: center;">
 	<img height="400" src="./imgs/help-block.png">
 </p>
