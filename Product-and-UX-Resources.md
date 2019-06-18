@@ -26,13 +26,18 @@ _Links in this doc are restricted. Reach out to @michaelccata for access._
 ### Winter/spring 2019 research
 - Timeline sections and restyled form components ([docs and videos](https://drive.google.com/open?id=1JFNt-gl9Rm_pMMNpnWbLO_jN3Yi2-6Dv))
 - Updated timeline validation ([Round 1 docs and videos](https://drive.google.com/open?id=1BjdpuwmT90we_Y66jYS1XiVS2x8MmntH))([Round 2 docs and videos](https://drive.google.com/open?id=1xGoQKsrIDOADtWBQ1wjMlNBQLssohdxv))
-- Review workflows ([docs, videos](https://drive.google.com/open?id=14-eb4CO9kYkIR2MOYBt-J0mT5efqEaBC))
+- Review workflows ([docs and videos](https://drive.google.com/open?id=14-eb4CO9kYkIR2MOYBt-J0mT5efqEaBC))
 
 
 ## Content review
 - Content reviewed/rewritten - includes rewritten questions that would require a policy change to implement ([doc](https://docs.google.com/document/d/1R_cVbgHD0MFCHq0aGvXbPHXxUmrSsGZpvnvgDRwzQBc/edit#))
 - List of questions, their help text and error text. Contains highlights and comments on things that seemed weird ([spreadsheet ](https://docs.google.com/spreadsheets/d/1AF8CtDvnQQe7EwgHXHPJNDQCC55gvPLjt3fNP9ZLZec/edit#gid=1643782187))
 - Comprehensive form tracking spreadsheet. This sheet is used to track a comparison of content between all 3 major form types (86, 85, 85P) as well as error messages and help text. ([Spreadsheet](https://docs.google.com/spreadsheets/d/1nHJhOiQFH2k0QzQQ0HkrsllDWh6ED5yi4ytbioiLjNs/edit?usp=sharing))
+
+## Official form types
+- SF-86 official content [guide](https://drive.google.com/file/d/1AdR_JmjEiIBzQ67OX1iy1y-0aeIz1eTb/view?usp=sharing)
+- SF-85 official content [guide](https://drive.google.com/file/d/1V2UB64Q0Cj_uRBkNqUiRX4XUOSInX_ie/view?usp=sharing)
+- SF-85P official content [guide](https://drive.google.com/file/d/1R3SjP-0R2V1IZEDdmOHzG2KO3iQh3PDO/view?usp=sharing)
 
 
 ## Usability testing resources
