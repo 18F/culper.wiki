@@ -63,9 +63,9 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 **Insights and solutions from this research:** 
 
-*Insight* Form sections were not being grouped in a logical way
+*Insight:* Form sections were not being grouped in a logical way
 
-*Solution* Reorganization of sections and subsections of the SF form into more intuitive and logical groupings. It also eases the applicant into the form. The first few sections are lighter weight personal details while the later sections dig deeper into more complicated situations.
+*Solution:* Reorganization of sections and subsections of the SF form into more intuitive and logical groupings. It also eases the applicant into the form. The first few sections are lighter weight personal details while the later sections dig deeper into more complicated situations.
 <img width="1201" alt="form sections" src="./imgs/form-navigation.png">
 
 - Questions were not easily understood due to jargon, acronyms, or unknown phrases
