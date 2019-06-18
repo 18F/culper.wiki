@@ -81,7 +81,7 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 **Improvement:** Build the new system as a responsive web application. This means that applicants can access the SF forms from any desktop or mobile device. The layout of the application will respond to each device size making it easier for applicants to the system from home, an office, or on the go using a tablet or smartphone.
 
 <p align="center">
-	<img src="./imgs/moblie-responsive.gif" alt="scrolling through eapp on a phone">
+	<img src="./imgs/mobile-responsive.gif" alt="scrolling through eapp on a phone">
 </p>
 
 ---
