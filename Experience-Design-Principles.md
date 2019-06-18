@@ -56,7 +56,7 @@ Design principles are concise, specific guidelines for generating and evaluating
 - Applicants should only need to fill out a particular piece of information once
 -  Information should be derived, where possible
 
-# Terminology
+## Terminology
 **Validation state**
 
 - Invalid
