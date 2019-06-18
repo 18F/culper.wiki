@@ -56,49 +56,49 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 ### Challenge: It takes too long for applicants to fill out the form and to be investigated
 
-*Insight:* Form sections are not being grouped in a logical way.
+**Insight:** Form sections are not being grouped in a logical way.
 
-*Improvement:* Reorganization of sections and subsections of the SF form into more intuitive and logical groupings. It also eases the applicant into the form. The first few sections are lighter weight personal details while the later sections dig deeper into more complicated situations.
+**Improvement:** Reorganization of sections and subsections of the SF form into more intuitive and logical groupings. It also eases the applicant into the form. The first few sections are lighter weight personal details while the later sections dig deeper into more complicated situations.
 
 [image of side navigation]
 
 ---
 
-*Insight:* Questions are not easily understood due to jargon, acronyms, or unknown phrases.
+**Insight:** Questions are not easily understood due to jargon, acronyms, or unknown phrases.
 
-*Improvement:* Provide additional help text for certain questions within the form. These additional help sections provide clarifying definitions of jargon or government acronyms in context of each question they're applied to.
+**Improvement:** Provide additional help text for certain questions within the form. These additional help sections provide clarifying definitions of jargon or government acronyms in context of each question they're applied to.
 
 [Image of help block]
 
 ---
 
-*Insight:*  Applicants need to navigate through all questions on the form, even if some weren't relavent to them.
+**Insight:**  Applicants need to navigate through all questions on the form, even if some weren't relavent to them.
 
-*Improvement:* Top level yes/no questions provide helpful branching. By answering “No” to certain questions, the following questions are hidden and the applicant can proceed to the next section. This branching ensures that the applicant only sees questions relevant to them as they are moving through the form.
+**Improvement:** Top level yes/no questions provide helpful branching. By answering “No” to certain questions, the following questions are hidden and the applicant can proceed to the next section. This branching ensures that the applicant only sees questions relevant to them as they are moving through the form.
 
 [GIF of question branching]
 
 ---
 
-*Insight:* Paper forms or eQip are not easly accessible from devices other than a desktop computer
+**Insight:** Paper forms or eQip are not easly accessible from devices other than a desktop computer
 
-*Improvement:* Build the new system as a responsive web application. This means that applicants can access the SF forms from any desktop or mobile device. The layout of the application will respond to each device size making it easier for applicants to the system from home, an office, or on the go using a tablet or smartphone.
+**Improvement:** Build the new system as a responsive web application. This means that applicants can access the SF forms from any desktop or mobile device. The layout of the application will respond to each device size making it easier for applicants to the system from home, an office, or on the go using a tablet or smartphone.
 
 [GIF of mobile repsonsive screens]
 
 ### Challenge: Applications have too many mistakes which slows down the investigation process
 
-*Insight:* Addresses account for the most innacuracies across the entire form.
+**Insight:** Addresses account for the most innacuracies across the entire form.
 
-*Improvement:* Use the U.S. Postal Service address validation tool to validate many of the addresses across the form. Validating and helping the applicant to correct these addresses before submission helps to cut down the number of errors/kickbacks from an agency reviewer.
+**Improvement:** Use the U.S. Postal Service address validation tool to validate many of the addresses across the form. Validating and helping the applicant to correct these addresses before submission helps to cut down the number of errors/kickbacks from an agency reviewer.
 
 [Image of USPS tool modal]
 
 ---
 
-*Insight:* Remembering information from past experiences (as far as 5-10 years back) is difficult.
+**Insight:** Remembering information from past experiences (as far as 5-10 years back) is difficult.
 
-*Improvement:* Provide a timeline validation tool in each section of the form that requests a series of events over a specific period of time. This tool helps the applicant to identify which parts of this time period they have successfully entered data and which parts are still missing data.
+**Improvement:** Provide a timeline validation tool in each section of the form that requests a series of events over a specific period of time. This tool helps the applicant to identify which parts of this time period they have successfully entered data and which parts are still missing data.
 
 Each of these timeline sections of the form will also show the applicant gap errors when they are missing information within a certain period of time.
 
