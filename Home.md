@@ -88,9 +88,9 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 [GIF of mobile repsonsive screens]
 
-## Challenge: Applications have too many mistakes which slows down the investigation process
+### Challenge: Applications have too many mistakes which slows down the investigation process
 
-## Challenge: Applications have too many mistakes which slows down the investigation process
+### Challenge: Applications have too many mistakes which slows down the investigation process
 
 ## Development setup
 Our development setup and other engineering resources are located in this repositories [README](https://github.com/18F/e-QIP-prototype#e-qip-prototype) file.
