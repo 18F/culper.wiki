@@ -119,7 +119,7 @@ Each of these timeline sections of the form will also show the applicant gap err
 **Improvement:** Many of the fields across the eApp validate in real time. This means that an applicant will know if they have made a mistake within a form field as soon as they leave that field. This helps to catch errors quickly and reduces the number of errors that an applicant has to fix across the form.
 
 <p align="center">
-	<img height="300" src="./imgs/realtime-feedback.gif" alt="error message appearing when typing an incorrect date">
+	<img height="250" src="./imgs/realtime-feedback.gif" alt="error message appearing when typing an incorrect date">
 </p>
 
 **Improvement:** Applicants are provided section review pages after each section that they complete. These section review pages help validate the full SF form in smaller increments so that the applicant is not overwhelmed with a large number of flags at the end of the form. It also allows applicants to double check their information at multiple point throughout the form.
