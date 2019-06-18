@@ -24,8 +24,8 @@ _Links in this doc are restricted. Reach out to @michaelccata for access._
 - Accessibility Considerations ([doc](https://docs.google.com/document/d/1P2ALdZCZiJchjs1R5HjBeTwO1Ls3Q2nmk_0-QjUfw0A/edit?usp=sharing))
 
 ### Winter/spring 2019 research
-- Timeline sections and restyled form components ([docs, videos](https://drive.google.com/open?id=1JFNt-gl9Rm_pMMNpnWbLO_jN3Yi2-6Dv))
-- Updated timeline validation ([Round 1 docs, videos](https://drive.google.com/open?id=1BjdpuwmT90we_Y66jYS1XiVS2x8MmntH))([Round 2 docs, videos](https://drive.google.com/open?id=1xGoQKsrIDOADtWBQ1wjMlNBQLssohdxv))
+- Timeline sections and restyled form components ([docs and videos](https://drive.google.com/open?id=1JFNt-gl9Rm_pMMNpnWbLO_jN3Yi2-6Dv))
+- Updated timeline validation ([Round 1 docs and videos](https://drive.google.com/open?id=1BjdpuwmT90we_Y66jYS1XiVS2x8MmntH))([Round 2 docs and videos](https://drive.google.com/open?id=1xGoQKsrIDOADtWBQ1wjMlNBQLssohdxv))
 - Review workflows ([docs, videos](https://drive.google.com/open?id=14-eb4CO9kYkIR2MOYBt-J0mT5efqEaBC))
 
 
@@ -45,7 +45,7 @@ _Links in this doc are restricted. Reach out to @michaelccata for access._
 In the past we’ve done a mix of usertesting.com and in person or video usability testing (roughly 5-7 users a sprint). Occasionally this has included people who use screenreaders but we have not done a large push to research this audience. Users and devices have not been part of research segmentation in the past, but its recommended that in the future there is very intentional and segment by device, usability, technical competency, contractor vs. federal hire, pc vs mac, etc.
 
 **User Acceptance Testing (UAT):**
-In addition to usability testing, we've UAT testing has been conducted throughout the development process. UAT testing is less focused on the usability of the system and more focused on finding bugs or regressions in the software. This type of testing is done less frequently than usability testing. Issues or bugs found during UAT are captured and tracked in an internal NBIS tracking tool. In 2018 and 2019 OPM and the Army have done a majority of the testing. In the summer of 2019 more agencies are being onboarded to test as part of the full Investigation Management testing process.
+In addition to usability testing, UAT testing has been conducted throughout the development process. UAT testing is less focused on the usability of the system and more focused on finding bugs or regressions in the software. This type of testing is done less frequently than usability testing. Issues or bugs found during UAT are captured and tracked in an internal NBIS tracking tool. In 2018 and 2019 OPM and the Army have done a majority of the testing. In the summer of 2019 more agencies are being onboarded to test as part of the full Investigation Management testing process.
 
 ## Feedback collection
 
