@@ -11,8 +11,8 @@ _Links in this doc are restricted. Reach out to @michaelccata for access._
 
 ## Maps
 * Initial 2017 Mapping of some process journeys after talking with those users and visiting several Army/DOD processing facilities. ([pdf](https://drive.google.com/open?id=1X3AhAtfrGfExG7CMyeJzrZYMsItnMVup))
-* eApp Customer Journey Map ([pdf](https://drive.google.com/open?id=1n21mW9t-fC7Z7nw2VOeDh3JnYDPq2JDK)) ([sketch](https://drive.google.com/open?id=1k-Vs3-2D-fdx6p52rAcg56WDU0YCdG2G))
-* eApp Customer Communication Opportunities ([pdf](https://drive.google.com/open?id=1PH_eZ3PLVK0Hy8TweCLUDu6o8955LJIs))
+* Customer Journey Map ([pdf](https://drive.google.com/open?id=1n21mW9t-fC7Z7nw2VOeDh3JnYDPq2JDK)) ([sketch](https://drive.google.com/open?id=1k-Vs3-2D-fdx6p52rAcg56WDU0YCdG2G))
+* Customer Communication Opportunities ([pdf](https://drive.google.com/open?id=1PH_eZ3PLVK0Hy8TweCLUDu6o8955LJIs))
 
 ## Interviews & Insights
 
@@ -23,7 +23,7 @@ _Links in this doc are restricted. Reach out to @michaelccata for access._
 - UX Research Update ([slides](https://docs.google.com/presentation/d/18qgGo4UUg1_S0FvbDnnCGxgGcVC9fD9Sde-nfnP9iug/edit?usp=sharing))
 - Collected Insights from Agency users ([mural](https://app.mural.co/invitation/mural/gsa6/1534277652750?sender=benjaminpeterson3332&key=b5c9b1dc-d35f-4046-9554-d81a3ff24fea))
 - Collected Insights from Applicant users ([mural](https://app.mural.co/invitation/mural/gsa6/1534277652750?sender=benjaminpeterson3332&key=b5c9b1dc-d35f-4046-9554-d81a3ff24fea))
-- Accessibility Considerations in eApp ([doc](https://docs.google.com/document/d/1P2ALdZCZiJchjs1R5HjBeTwO1Ls3Q2nmk_0-QjUfw0A/edit?usp=sharing))
+- Accessibility Considerations ([doc](https://docs.google.com/document/d/1P2ALdZCZiJchjs1R5HjBeTwO1Ls3Q2nmk_0-QjUfw0A/edit?usp=sharing))
 
 ### Winter/Spring 2019 Research
 - Timeline sections and restyled form components ([docs, videos](https://drive.google.com/open?id=1JFNt-gl9Rm_pMMNpnWbLO_jN3Yi2-6Dv))
@@ -55,4 +55,4 @@ In addition to usability testing, we've UAT testing has been conducted throughou
 
 **Continual Qualitative Collection**
 - Rate this form/open answer feedback [form](https://docs.google.com/forms/d/1yrWUCdgdh-BYAUUPKII5hKutJUCU6eJmmN31jUCkyGo/edit)
-- A version of this form could always be attached on final page in eApp after an applicant submits their form for continued qualitative data collection and usability testers
+- A version of this form could always be attached on final page in the system after an applicant submits their form for continued qualitative data collection and usability testers

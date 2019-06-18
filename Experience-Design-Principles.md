@@ -1,7 +1,7 @@
-# eApp Experience Design Principles 
-Design principles are concise, specific guidelines for generating and evaluating ideas and artifacts. The goal of these principles are to give the team a shared language to describe the product and evaluation criteria for features. This is meant to cover design principles specific to eApp, rather than general best practices.
+# Experience Design Principles 
+Design principles are concise, specific guidelines for generating and evaluating ideas and artifacts. The goal of these principles are to give the team a shared language to describe the product and evaluation criteria for features. This is meant to cover design principles specific to Pendleton (eApp), rather than general best practices.
 
-## A person using eApp should have a consistent experience 
+## A person using the system should have a consistent experience 
 - Left menu should always be visible unless viewing at mobile width
 - Equivalent experience on desktop and mobile. A person should be able to accomplish the same actions on each
 - Accommodating applicants filling/reviewing the form in a non-linear order
@@ -12,8 +12,8 @@ Design principles are concise, specific guidelines for generating and evaluating
 - Consistent patterns
 	- Form inputs/pages act the same across the site
 
-## A person using eApp should Trust the application to deliver what’s expected (to applicant and reviewer)
-- User input should trigger an eApp response with constant and consistent feedback loop from eApp (see below for feedback examples)
+## A person using the system should Trust the application to deliver what’s expected (to applicant and reviewer)
+- User input should trigger a system response with constant and consistent feedback loop (see below for feedback examples)
 		- Data is being validated accurately
 	- Error messages should only show if content is incorrect
 	- Error messages say what’s expected rather than just what’s wrong 
@@ -44,13 +44,13 @@ Design principles are concise, specific guidelines for generating and evaluating
 	- A section should show green only when all subsections and fields are fully and complete
 	- If a subsection shows an error, the section above it should show an error
 
-## A person using eApp should understand each question, what it’s asking of them and how to enter their information
+## A person using the system should understand each question, what it’s asking of them and how to enter their information
 - Questions with jargon or acronyms should define those terms in help blocks
 - In text fields, the default is to leave fields blank and have supporting text as the title of the field or in the helptext
 
-## A person using eApp should be able to fully complete the requirements of the their SF form (SF-86, SF-85, SF-85P)
-- A person must be able to fill out and complete the form even if eApp flags their true information as false. (note: this doesn't happen now but maybe we need some kind of override at the end that allows submission regardless of validation errors eApp throws up)
-- Add a comment for any field (note: this doesn't happen in eApp right now. But worth considering)
+## A person using the system should be able to fully complete the requirements of the their SF form (SF-86, SF-85, SF-85P)
+- A person must be able to fill out and complete the form even if the system flags their true information as false. (note: this doesn't happen now but maybe we need some kind of override at the end that allows submission regardless of validation errors the system throws up)
+- Add a comment for any field (note: this doesn't happen in the system right now. But worth considering)
 
 ## Minimize hassle
 - Applicants should only need to fill out a particular piece of information once
