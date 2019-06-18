@@ -49,8 +49,4 @@ In addition to usability testing, we've UAT testing has been conducted throughou
 
 ## Feedback collection
 
-**Continual qualitative feedback**
-
-Rate this form/open answer feedback [form](https://docs.google.com/forms/d/1yrWUCdgdh-BYAUUPKII5hKutJUCU6eJmmN31jUCkyGo/edit)
- 
-A version of this form could always be attached on final page in the system after an applicant submits their form for continued qualitative data collection and usability testers
+[This qualitative feedback form](https://docs.google.com/forms/d/1yrWUCdgdh-BYAUUPKII5hKutJUCU6eJmmN31jUCkyGo/edit) could always be attached on final page in the system after an applicant submits their form for continued qualitative data.
