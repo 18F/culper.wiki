@@ -69,7 +69,7 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 [image of side navigation]
 
-</hr>
+---
 
 *Insights:* Questions were not easily understood due to jargon, acronyms, or unknown phrases
 - Applicants needed to navigate through all questions on the form, even if some weren't relavent to them
