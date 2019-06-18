@@ -54,7 +54,7 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 **Improvement:** Reorganization of sections and subsections of the SF form into more intuitive and logical groupings. It also eases the applicant into the form. The first few sections are lighter weight personal details while the later sections dig deeper into more complicated situations.
 
-[image of side navigation]
+<img src="./imgs/form-navigation.png">
 
 ---
 
@@ -62,7 +62,7 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 **Improvement:** Provide additional help text for certain questions within the form. These additional help sections provide clarifying definitions of jargon or government acronyms in context of each question they're applied to.
 
-[Image of help block]
+<img height="200" src="./imgs/help-block.png">
 
 ---
 
@@ -94,7 +94,7 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 **Improvement:** Use the U.S. Postal Service address validation tool to validate many of the addresses across the form. Validating and helping the applicant to correct these addresses before submission helps to cut down the number of errors/kickbacks from an agency reviewer.
 
-[Image of USPS tool modal]
+[GIF of USPS tool modal]
 
 ---
 
