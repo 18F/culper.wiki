@@ -2,12 +2,6 @@
 
 <img width="1201" alt="pendleton-header" src="./imgs/pendleton-header.png">
 
-<p align="center">
- <img src="https://user-images.githubusercontent.com/4196834/58353969-fe88e500-7e3d-11e9-8d6a-6315b74ceaef.png" height="225">
- <img src="https://user-images.githubusercontent.com/4196834/58353970-fe88e500-7e3d-11e9-8325-2f4d3b1043ef.png" height="225">
- <img src="https://user-images.githubusercontent.com/4196834/58353971-fe88e500-7e3d-11e9-876d-318e0606906c.png" height="225">
-</p>
-
 ## Background
 NBIS (National Background Investigation System) is responsible for creating a new platform that would replace eQIP and other existing OPM systems to modernize the background investigation process. 18F has worked closely with NBIB (OPM) and NBIS (DISA) to replace the applicant-facing functionality of eQIP by testing and deploying a new system called eApp. Pendleton is the open source portion of eApp.
 
