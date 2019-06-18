@@ -88,6 +88,22 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 ### Challenge: Applications have too many mistakes which slows down the investigation process
 
+*Insight:* Addresses account for the most innacuracies across the entire form.
+
+*Improvement:* Use the U.S. Postal Service address validation tool to validate many of the addresses across the form. Validating and helping the applicant to correct these addresses before submission helps to cut down the number of errors/kickbacks from an agency reviewer.
+
+[Image of USPS tool modal]
+
+---
+
+*Insight:* Remembering information from past experiences (as far as 5-10 years back) is difficult.
+
+*Improvement:* Provide a timeline validation tool in each section of the form that requests a series of events over a specific period of time. This tool helps the applicant to identify which parts of this time period they have successfully entered data and which parts are still missing data.
+
+Each of these timeline sections of the form will also show the applicant gap errors when they are missing information within a certain period of time.
+
+[Image of timeline validation tool and gap error]
+
 ### Challenge: Applications have too many mistakes which slows down the investigation process
 
 ## Development setup
