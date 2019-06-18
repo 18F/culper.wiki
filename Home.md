@@ -54,7 +54,7 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 **Improvement:** Reorganization of sections and subsections of the SF form into more intuitive and logical groupings. It also eases the applicant into the form. The first few sections are lighter weight personal details while the later sections dig deeper into more complicated situations.
 
-<img src="./imgs/form-navigation.png">
+<img src="./imgs/form-navigation.png" alt="side navigation">
 
 ---
 
@@ -63,7 +63,7 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 **Improvement:** Provide additional help text for certain questions within the form. These additional help sections provide clarifying definitions of jargon or government acronyms in context of each question they're applied to.
 
 <p align="center">
-	<img height="400" src="./imgs/help-block.png">
+	<img height="400" src="./imgs/help-block.png" alt="Question with help block open">
 </p>
 
 ---
@@ -72,7 +72,7 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 **Improvement:** Top level yes/no questions provide helpful branching. By answering “No” to certain questions, the following questions are hidden and the applicant can proceed to the next section. This branching ensures that the applicant only sees questions relevant to them as they are moving through the form.
 
-[GIF of question branching]
+<img src="./imgs/branching.gif" alt="Opening and closing a question branch">
 
 ---
 
