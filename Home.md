@@ -50,17 +50,15 @@ Pendleton employed a user-centered design approach leveraging key principles fro
 ## Our hypothesis
 We believe that by introducing a simpler, more accurate, and less burdensome system, we will speed up the time it takes for applicants to complete the first step in the investigation process. And, we believe that this will result in a faster overall investigation while providing more accurate background data.
 
-## Challenges and solutions
+## Challenges and improvements
+
+The team took a holistic look at the standard form (SF) organization and how eQip was currently digitizing these forms for use on the internet. User interviews with applicants and agencies uncovered insights within these challenges and opportunities for improvement.
 
 ### Challenge: It takes too long for applicants to fill out the form and to be investigated
 
-The team took a holistic look at the standard form (SF) organization and how eQip was currently digitizing these forms for use on the internet. User interviews with applicants and agencies uncovered insights and opportunities for improvement.
+*Insight:* Form sections are not being grouped in a logical way.
 
-**Insights and solutions from this research:** 
-
-*Insight:* Form sections were not being grouped in a logical way.
-
-*Solution:* Reorganization of sections and subsections of the SF form into more intuitive and logical groupings. It also eases the applicant into the form. The first few sections are lighter weight personal details while the later sections dig deeper into more complicated situations.
+*Improvement:* Reorganization of sections and subsections of the SF form into more intuitive and logical groupings. It also eases the applicant into the form. The first few sections are lighter weight personal details while the later sections dig deeper into more complicated situations.
 
 [image of side navigation]
 
@@ -68,23 +66,23 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 *Insight:* Questions are not easily understood due to jargon, acronyms, or unknown phrases.
 
-*Solution:* Provide additional help text for certain questions within the form. These additional help sections provide clarifying definitions of jargon or government acronyms in context of each question they're applied to.
+*Improvement:* Provide additional help text for certain questions within the form. These additional help sections provide clarifying definitions of jargon or government acronyms in context of each question they're applied to.
 
 [Image of help block]
 
 ---
 
-*Insight:*  Applicants needed to navigate through all questions on the form, even if some weren't relavent to them
+*Insight:*  Applicants need to navigate through all questions on the form, even if some weren't relavent to them.
 
-*Solution:* Top level yes/no questions provide helpful branching. By answering “No” to certain questions, the following questions are hidden and the applicant can proceed to the next section. This branching ensures that the applicant only sees questions relevant to them as they are moving through the form.
+*Improvement:* Top level yes/no questions provide helpful branching. By answering “No” to certain questions, the following questions are hidden and the applicant can proceed to the next section. This branching ensures that the applicant only sees questions relevant to them as they are moving through the form.
 
 [GIF of question branching]
 
 ---
 
-*Insight:* Paper forms or eQip was not easly accessible from devices other than a desktop computer
+*Insight:* Paper forms or eQip are not easly accessible from devices other than a desktop computer
 
-*Solution:* Build the new system as a responsive web application. This means that applicants can access the SF forms from any desktop or mobile device. The layout of the application will respond to each device size making it easier for applicants to the system from home, an office, or on the go using a tablet or smartphone.
+*Improvement:* Build the new system as a responsive web application. This means that applicants can access the SF forms from any desktop or mobile device. The layout of the application will respond to each device size making it easier for applicants to the system from home, an office, or on the go using a tablet or smartphone.
 
 [GIF of mobile repsonsive screens]
 
