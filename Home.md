@@ -56,6 +56,7 @@ Pendleton employed a user-centered design approach leveraging key principles fro
 We believe that by introducing a simpler, more accurate, and less burdensome system, we will speed up the time it takes for applicants to complete the first step in the investigation process. And, we believe that this will result in a faster overall investigation while providing more accurate background data.
 
 ## Our solutions
+
 ### Challenge: It takes too long for applicants to fill out the form and to be investigated
 
 The team took a holistic look at the standard form (SF) organization and how eQip was currently digitizing these forms for use on the internet. User interviews with applicants and agencies uncovered insights and opportunities for improvement.
