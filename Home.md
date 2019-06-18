@@ -1,11 +1,11 @@
 # Project Pendleton
 
-![pendleton-header](https://user-images.githubusercontent.com/4196834/59685609-59e29480-91aa-11e9-9af3-f1f7d20ee0c7.png)
+<img width="1201" alt="pendleton-header" src="https://user-images.githubusercontent.com/4196834/59687764-ebea9d00-91aa-11e9-91be-f164f318e0c8.png">
 
 <p align="center">
- <img src="https://user-images.githubusercontent.com/4196834/58353969-fe88e500-7e3d-11e9-8d6a-6315b74ceaef.png" height="200">
- <img src="https://user-images.githubusercontent.com/4196834/58353970-fe88e500-7e3d-11e9-8325-2f4d3b1043ef.png" height="200">
- <img src="https://user-images.githubusercontent.com/4196834/58353971-fe88e500-7e3d-11e9-876d-318e0606906c.png" height="200">
+ <img src="https://user-images.githubusercontent.com/4196834/58353969-fe88e500-7e3d-11e9-8d6a-6315b74ceaef.png" height="225">
+ <img src="https://user-images.githubusercontent.com/4196834/58353970-fe88e500-7e3d-11e9-8325-2f4d3b1043ef.png" height="225">
+ <img src="https://user-images.githubusercontent.com/4196834/58353971-fe88e500-7e3d-11e9-876d-318e0606906c.png" height="225">
 </p>
 
 ## Background
