@@ -68,7 +68,7 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 ---
 
-**Insight:**  Applicants need to navigate through all questions on the form, even if some weren't relavent to them.
+**Insight:**  Applicants have to navigate through all questions in the form, even if some aren't relavent to them.
 
 **Improvement:** Top level yes/no questions provide helpful branching. By answering “No” to certain questions, the following questions are hidden and the applicant can proceed to the next section. This branching ensures that the applicant only sees questions relevant to them as they are moving through the form.
 
