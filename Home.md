@@ -104,7 +104,21 @@ Each of these timeline sections of the form will also show the applicant gap err
 
 [Image of timeline validation tool and gap error]
 
-### Challenge: Applications have too many mistakes which slows down the investigation process
+---
+
+**Insight:** Applicants can be overwhelmed with errors all at once.
+
+**Improvement:** Many of the fields across the eApp validate in real time. This means that an applicant will know if they have made a mistake within a form field as soon as they leave that field. This helps to catch errors quickly and reduces the number of errors that an applicant has to fix across the form.
+
+[GIF of real-time validation]
+
+**Improvement:** Applicants are provided section review pages after each section that they complete. These section review pages help validate the full SF form in smaller increments so that the applicant is not overwhelmed with a large number of flags at the end of the form. It also allows applicants to double check their information at multiple point throughout the form.
+
+[GIF of section review page]
+
+---
+
+### Challenge: Stakeholders don't continuously improve process
 
 ## Development setup
 Our development setup and other engineering resources are located in this repositories [README](https://github.com/18F/e-QIP-prototype#e-qip-prototype) file.
