@@ -47,15 +47,10 @@ Pendleton employed a user-centered design approach leveraging key principles fro
 - Investigators and adjudicators conducting the investigations
 - NBIS technology teams integrating all background investigation systems
 
-## The challenges we face
-- **TIME** It takes too long for applicants to fill out the form and to be investigated
-- **ACCURACY** Applications have too many mistakes which slows down the investigation process
-- **MINDSET SHIFT** Stakeholders don’t continuously improve process
-
 ## Our hypothesis
 We believe that by introducing a simpler, more accurate, and less burdensome system, we will speed up the time it takes for applicants to complete the first step in the investigation process. And, we believe that this will result in a faster overall investigation while providing more accurate background data.
 
-## Our solutions
+## Challenges and solutions
 
 ### Challenge: It takes too long for applicants to fill out the form and to be investigated
 
@@ -71,7 +66,7 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 ---
 
-*Insight:* Questions were not easily understood due to jargon, acronyms, or unknown phrases.
+*Insight:* Questions are not easily understood due to jargon, acronyms, or unknown phrases.
 
 *Solution:* Provide additional help text for certain questions within the form. These additional help sections provide clarifying definitions of jargon or government acronyms in context of each question they're applied to.
 
@@ -92,6 +87,10 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 *Solution:* Build the new system as a responsive web application. This means that applicants can access the SF forms from any desktop or mobile device. The layout of the application will respond to each device size making it easier for applicants to the system from home, an office, or on the go using a tablet or smartphone.
 
 [GIF of mobile repsonsive screens]
+
+## Challenge: Applications have too many mistakes which slows down the investigation process
+
+## Challenge: Applications have too many mistakes which slows down the investigation process
 
 ## Development setup
 Our development setup and other engineering resources are located in this repositories [README](https://github.com/18F/e-QIP-prototype#e-qip-prototype) file.
