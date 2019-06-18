@@ -124,7 +124,7 @@ Each of these timeline sections of the form will also show the applicant gap err
 
 **Improvement:** Applicants are provided section review pages after each section that they complete. These section review pages help validate the full SF form in smaller increments so that the applicant is not overwhelmed with a large number of flags at the end of the form. It also allows applicants to double check their information at multiple point throughout the form.
 
-[GIF of section review page]
+<img src="./imgs/section-review.gif" alt="scrolling through a section review page">
 
 ---
 
