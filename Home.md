@@ -57,7 +57,7 @@ Pendleton employed a user-centered design approach leveraging key principles fro
 ## Development setup
 Our development setup and other engineering resources are located in this repositories [README](https://github.com/18F/e-QIP-prototype#e-qip-prototype) file.
 
-## Why call it Project Pendleton?
+## Why Project Pendleton?
 The name Pendleton refers to the [Pendleton Civil Service Reform Act](https://en.wikipedia.org/wiki/Pendleton_Civil_Service_Reform_Act), which established the principle that federal jobs should be awarded on the basis of merit rather than through political connections. Congress enacted the legislation at a time of growing revulsion among voters over the toxic effect of the spoils system on good governance. 
 
 This act is said to be the first step toward the U.S. personnel security program, of which eApp is a part of.
