@@ -108,7 +108,9 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 Each of these timeline sections of the form will also show the applicant gap errors when they are missing information within a certain period of time.
 
-[Image of timeline validation tool and gap error]
+<p align="center">
+	<img height="400" src="./imgs/timeline-validation.png" alt="timeline validation tool showing missing entries">
+</p>
 
 ---
 
