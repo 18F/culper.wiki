@@ -20,12 +20,6 @@ Pendleton employed a user-centered design approach leveraging key principles fro
 
 [![pendleton demo](https://user-images.githubusercontent.com/4196834/59688558-f6f1fd00-91ab-11e9-98f8-c201edcfa5ad.png)](https://google.com)
 
-## The problems we're solving
-- **TIME** It takes too long for applicants to fill out the form and to be investigated
-- **ACCURACY** Applications have too many mistakes which slows down the investigation process
-- **TRANSPARENCY** Agencies can’t see applicants’ progress
-- **MINDSET SHIFT** Stakeholders don’t continuously improve process
-
 ## Goals
 
 ### Project goals
@@ -53,6 +47,33 @@ Pendleton employed a user-centered design approach leveraging key principles fro
 - Investigators and adjudicators conducting the investigations
 - NBIS technology teams integrating all background investigation systems
 
+## The challenges we face
+- **TIME** It takes too long for applicants to fill out the form and to be investigated
+- **ACCURACY** Applications have too many mistakes which slows down the investigation process
+- **MINDSET SHIFT** Stakeholders don’t continuously improve process
+
+## Our hypothesis
+We believe that by introducing a simpler, more accurate, and less burdensome system, we will speed up the time it takes for applicants to complete the first step in the investigation process. And, we believe that this will result in a faster overall investigation while providing more accurate background data.
+
+## Our solutions
+### Challenge: It takes too long for applicants to fill out the form and to be investigated
+
+The team took a holistic look at the standard form (SF) organization and how eQip was currently digitizing these forms for use on the internet. User interviews with applicants and agencies uncovered insights and opportunities for improvement.
+
+**Insights and solutions from this research:** 
+
+*Insight*
+
+Form sections were not being grouped in a logical way
+
+*Solution*
+
+Reorganization of sections and subsections of the SF form into more intuitive and logical groupings. It also eases the applicant into the form. The first few sections are lighter weight personal details while the later sections dig deeper into more complicated situations.
+<img width="1201" alt="form sections" src="./imgs/form-navigation.png">
+
+- Questions were not easily understood due to jargon, acronyms, or unknown phrases
+- Applicants needed to navigate through all questions on the form, even if some weren't relavent to them
+- Paper forms or eQip was not easly accessible from devices other than a desktop computer
 
 ## Development setup
 Our development setup and other engineering resources are located in this repositories [README](https://github.com/18F/e-QIP-prototype#e-qip-prototype) file.
