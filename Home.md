@@ -25,8 +25,9 @@ Take a look at our demo video for more details
 - Successfully integrate with the larger NBIS platform for the full background investigation process
 
 ### Product goals
-- Provide applicants a faster and more accurate tool for submitting their information for the background investigation process.
-- Speed up the background investigation process by seeding it with accurate and well formatted data.
+- Provide applicants a faster and more accurate tool for submitting their information for the background investigation process
+- Speed up the overall background investigation process by seeding it with accurate and well formatted data
+- Create a more flexible system for developing and releasing updates to background investigation forms
 
 ## Key Stakeholders and User Groups
 
@@ -41,6 +42,7 @@ Take a look at our demo video for more details
 - Applicants for varying levels of security clearances (both Federal and industry employees)
 - Government and industry agencies requesting background investigation for future or current employees
 - Investigators and adjudicators conducting the investigations
+- NBIS technology teams integrating all background investigation systems
 
 
 ## Development setup
