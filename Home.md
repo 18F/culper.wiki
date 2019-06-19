@@ -91,7 +91,7 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 **Improvement:** As applicants are filling out their forms, the system will autosave their progress. This helps to boost confidence that their information will be safe if they leave the page or sign out. 
 
 <p align="center">
-	<img height="200" src="./imgs/save-button.png" alt="Auto-save button image">
+	<img height="250" src="./imgs/save-button.png" alt="Auto-save button image">
 </p>
 
 ### Challenge: Applications have too many mistakes which slows down the investigation process
