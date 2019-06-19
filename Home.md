@@ -136,7 +136,7 @@ Each of these timeline sections of the form will also show the applicant gap err
 
 **Usability testing:** Throughout development the product and design team conducted regular usability testing sessions with a wide variety of users. These sessions were done in person, remotely via video chat, or using usertesting.com. More than 100 people have participated in these usability sessions with roughly 5-7 participants testing per sprint. These sessions helped the team itertively improve the UI as well as the organization of the form itself.
 
-[Image of iterations of the UI and or any usability session photos we have?]
+Take a look at an example of usability testing feedback and solution exploration. ([Findings presentation](./docs/usability-testing-example.pdf))
 
 **User acceptance testing (UAT):** In addition to usability testing, UAT testing has been conducted throughout the development process. UAT testing is less focused on the usability of the system and more focused on finding bugs or regressions in the software. This type of testing is done less frequently than usability testing. Issues or bugs found during UAT are captured and tracked in an internal NBIS tracking tool. In 2018 and 2019 OPM and the Army have done a majority of the testing. In the summer of 2019 more agencies are being onboarded to test as part of the full Investigation Management testing process.
 
