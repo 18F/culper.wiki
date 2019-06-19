@@ -100,7 +100,7 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 **Improvement:** Use the U.S. Postal Service address validation tool to validate many of the addresses across the form. Validating and helping the applicant to correct these addresses before submission helps to cut down the number of errors/kickbacks from an agency reviewer.
 
-[GIF of USPS tool modal]
+<img src="./imgs/address-check.gif" alt="screen recording showing address validation tool">
 
 ---
 
