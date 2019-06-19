@@ -134,7 +134,7 @@ Each of these timeline sections of the form will also show the applicant gap err
 
 ## Testing
 
-**Usability testing:** As the form system was being developed the product and design team conducted regular usability testing sessions with a wide variety of users. These sessions were done in person, remotely via video chat, or using usertesting.com. More than 100 people have participated in these usability sessions with roughly 5-7 participants testing per sprint. These sessions helped the team itertively improve the UI as well as the organization of the form itself.
+**Usability testing:** Throughout development the product and design team conducted regular usability testing sessions with a wide variety of users. These sessions were done in person, remotely via video chat, or using usertesting.com. More than 100 people have participated in these usability sessions with roughly 5-7 participants testing per sprint. These sessions helped the team itertively improve the UI as well as the organization of the form itself.
 
 [Image of iterations of the UI and or any usability session photos we have?]
 
