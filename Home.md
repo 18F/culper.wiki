@@ -46,7 +46,7 @@ We believe that by introducing a simpler, more accurate, and less burdensome sys
 
 ## Challenges and improvements
 
-The team took a holistic look at the standard form (SF) organization and how eQip was currently digitizing these forms for use on the internet. User interviews with applicants and agencies uncovered insights within these challenges and opportunities for improvement.
+The team took a holistic look at the standard form (SF) organization and how eQip was currently digitizing these forms in order to better understand the challenges with the current system. User interviews with applicants and agencies uncovered insights within these challenges and opportunities for improvement.
 
 ### Challenge: It takes too long for applicants to fill out the form and to be investigated
 
