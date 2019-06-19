@@ -37,7 +37,7 @@ Pendleton employed a user-centered design approach leveraging key principles fro
 
 ### User groups
 - Applicants for varying levels of security clearances (both Federal and industry employees)
-- Government and industry agencies requesting background investigation for future or current employees
+- Government and industry agencies requesting background investigations for employees
 - Investigators and adjudicators conducting background investigations
 - NBIS technology teams integrating all background investigation systems
 
