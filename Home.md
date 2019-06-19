@@ -76,7 +76,7 @@ The team took a holistic look at the organization of the [standard Federal Inves
 
 ---
 
-**Insight:** Paper forms or eQip are not easly accessible from devices other than a desktop computer
+**Insight:** Paper forms or eQip are not easly accessible from devices other than a desktop computer.
 
 **Improvement:** We built the new system as a responsive web application. This means that applicants can access the SF forms from any desktop or mobile device. The layout of the application will respond to each device size making it easier for applicants to the system from home, an office, or on the go using a tablet or smartphone.
 
