@@ -52,7 +52,7 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 **Insight:** Form sections are not being grouped in a logical way.
 
-**Improvement:** Reorganization of sections and subsections of the SF form into more intuitive and logical groupings. It also eases the applicant into the form. The first few sections are lighter weight personal details while the later sections dig deeper into more complicated situations.
+**Improvement:** We reorganize sections and subsections of the SF forms into more intuitive and logical groupings. This organization eases the applicant into the form. The first few sections are lighter weight personal details while the later sections dig deeper into more complicated situations.
 
 <img src="./imgs/form-navigation.png" alt="side navigation">
 
@@ -60,7 +60,7 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 **Insight:** Questions are not easily understood due to jargon, acronyms, or unknown phrases.
 
-**Improvement:** Provide additional help text for certain questions within the form. These additional help sections provide clarifying definitions of jargon or government acronyms in context of each question they're applied to.
+**Improvement:** We provide additional help text for certain questions within the form. These additional help callouts provide clarifying definitions of jargon or government acronyms in context of each question they're applied to.
 
 <p align="center">
 	<img height="400" src="./imgs/help-block.png" alt="Question with help block open">
@@ -70,7 +70,7 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 **Insight:**  Applicants have to navigate through all questions in the form, even if some aren't relavent to them.
 
-**Improvement:** Top level yes/no questions provide helpful branching. By answering “No” to certain questions, the following questions are hidden and the applicant can proceed to the next section. This branching ensures that the applicant only sees questions relevant to them as they are moving through the form.
+**Improvement:** Top level yes/no questions provide helpful question branching. By answering “No” to certain questions, the following questions are hidden and the applicant can proceed to the next section. This branching ensures that the applicant only sees questions relevant to them as they are moving through the form.
 
 <img src="./imgs/branching.gif" alt="Opening and closing a question branch">
 
@@ -78,7 +78,7 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 **Insight:** Paper forms or eQip are not easly accessible from devices other than a desktop computer
 
-**Improvement:** Build the new system as a responsive web application. This means that applicants can access the SF forms from any desktop or mobile device. The layout of the application will respond to each device size making it easier for applicants to the system from home, an office, or on the go using a tablet or smartphone.
+**Improvement:** We built the new system as a responsive web application. This means that applicants can access the SF forms from any desktop or mobile device. The layout of the application will respond to each device size making it easier for applicants to the system from home, an office, or on the go using a tablet or smartphone.
 
 <p align="center">
 	<img height="500" src="./imgs/mobile-responsive.gif" alt="scrolling through eapp on a phone">
@@ -98,7 +98,7 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 **Insight:** Addresses account for the most innacuracies across the entire form.
 
-**Improvement:** Use the U.S. Postal Service address validation tool to validate many of the addresses across the form. Validating and helping the applicant to correct these addresses before submission helps to cut down the number of errors/kickbacks from an agency reviewer.
+**Improvement:** We incorporated a U.S. Postal Service address validation tool to validate many of the addresses across the form. Validating and helping the applicant to correct these addresses before submission helps to cut down the number of errors/kickbacks from an agency reviewer.
 
 <img src="./imgs/address-check.gif" alt="screen recording showing address validation tool">
 
@@ -106,7 +106,7 @@ The team took a holistic look at the standard form (SF) organization and how eQi
 
 **Insight:** Remembering information from past experiences (as far as 5-10 years back) is difficult.
 
-**Improvement:** Provide a timeline validation tool in each section of the form that requests a series of events over a specific period of time. This tool helps the applicant to identify which parts of this time period they have successfully entered data and which parts are still missing data.
+**Improvement:** We built a timeline validation tool in each section of the form that requests a series of events over a specific period of time. This tool helps the applicant to identify which parts of this time period they have successfully entered data and which parts are still missing data.
 
 Each of these timeline sections of the form will also show the applicant gap errors when they are missing information within a certain period of time.
 
@@ -118,7 +118,7 @@ Each of these timeline sections of the form will also show the applicant gap err
 
 **Insight:** Applicants can be overwhelmed with errors all at once.
 
-**Improvement:** Many of the fields across the eApp validate in real time. This means that an applicant will know if they have made a mistake within a form field as soon as they leave that field. This helps to catch errors quickly and reduces the number of errors that an applicant has to fix across the form.
+**Improvement:** Many of the fields across the system validate in real time. This means that an applicant will know if they have made a mistake within a form field as soon as they leave that field. This helps to catch errors quickly and reduces the number of errors that an applicant has to fix across the form.
 
 <p align="center">
 	<img height="250" src="./imgs/realtime-feedback.gif" alt="error message appearing when typing an incorrect date">
