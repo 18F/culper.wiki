@@ -1,7 +1,7 @@
 <img alt="culper logo" src="./imgs/culper-header.svg">
 
 ## Background
-NBIS (National Background Investigation System) is responsible for creating a new platform that would replace [eQip](https://nbib.opm.gov/e-qip-background-investigations/) and other existing OPM systems to modernize the background investigation process. 18F has worked closely with NBIB (OPM) and NBIS (DISA) to replace the applicant-facing functionality of eQIP by testing and deploying a new system called eApp. Culper is the open source component of eApp.
+NBIS (National Background Investigation System) is responsible for creating a new platform that would replace [e-QIP](https://nbib.opm.gov/e-qip-background-investigations/) and other existing OPM systems to modernize the background investigation process. 18F has worked closely with NBIB (OPM) and NBIS (DISA) to replace the applicant-facing functionality of e-QIP by testing and deploying a new system called eApp. Culper is the open source component of eApp.
 
 ## The product
 With over 3.4 million clearance holders between federal and industry employees the background investigation process is a large undertaking. The first step for applicants is to provide detailed personal information which will be used throughout the remainder of the investigation. On average it takes 3 weeks to complete the first step in this process. That is where Culper (as part of eApp) gets involved. This new system was built to accelerate the background investigation process and address the most painful part of the process for applicants, the form.
@@ -28,7 +28,7 @@ Culper employed a user-centered design approach leveraging key principles from t
 
 ### Stakeholders
 - National Background Investigation System (NBIS)
-- Office of Personnel Mangement(OPM) 
+- Office of Personnel Management (OPM) 
 - Defense Security Service (DSS)
 - Defense Information Systems Agency (DISA)
 - National Background Investigation Bureau (NBIB)
@@ -44,7 +44,7 @@ We believe that by introducing a simpler, more accurate, and less burdensome sys
 
 ## Challenges and improvements
 
-The team took a holistic look at the organization of the [standard Federal Investigation forms](https://www.opm.gov/forms/Federal-Investigation-Forms/) and how the current online tool ([eQip](https://nbib.opm.gov/e-qip-background-investigations/)) currently displayed the forms in order to better understand the challenges with the current system. User interviews with applicants and agencies uncovered insights within these challenges and opportunities for improvement.
+The team took a holistic look at the organization of the [standard Federal Investigation forms](https://www.opm.gov/forms/Federal-Investigation-Forms/) and how the current online tool ([e-QIP](https://nbib.opm.gov/e-qip-background-investigations/)) currently displayed the forms in order to better understand the challenges with the current system. User interviews with applicants and agencies uncovered insights within these challenges and opportunities for improvement.
 
 ### Challenge: It takes too long for applicants to fill out the form and to be investigated
 
@@ -66,7 +66,7 @@ The team took a holistic look at the organization of the [standard Federal Inves
 
 ---
 
-**Insight:**  Applicants have to navigate through all questions in the form, even if some aren't relavent to them.
+**Insight:**  Applicants have to navigate through all questions in the form, even if some aren't relevant to them.
 
 **Improvement:** Top level yes/no questions provide helpful question branching. By answering “No” to certain questions, the following questions are hidden and the applicant can proceed to the next section. This branching ensures that the applicant only sees questions relevant to them as they are moving through the form.
 
@@ -74,7 +74,7 @@ The team took a holistic look at the organization of the [standard Federal Inves
 
 ---
 
-**Insight:** Paper forms or eQip are not easly accessible from devices other than a desktop computer.
+**Insight:** Paper forms or e-QIP are not easily accessible from devices other than a desktop computer.
 
 **Improvement:** We built the new system as a responsive web application. This means that applicants can access the SF forms from any desktop or mobile device. The layout of the application will respond to each device size making it easier for applicants to the system from home, an office, or on the go using a tablet or smartphone.
 
@@ -94,7 +94,7 @@ The team took a holistic look at the organization of the [standard Federal Inves
 
 ### Challenge: Applications have too many mistakes which slows down the investigation process
 
-**Insight:** Addresses account for the most innacuracies across the entire form.
+**Insight:** Addresses account for the most inaccuracies across the entire form.
 
 **Improvement:** We incorporated a U.S. Postal Service address validation tool to validate many of the addresses across the form. Validating and helping the applicant to correct these addresses before submission helps to cut down the number of errors/kickbacks from an agency reviewer.
 
@@ -132,11 +132,11 @@ Each of these timeline sections of the form will also show the applicant gap err
 
 ## Testing
 
-**Usability testing:** Throughout development the product and design team conducted regular usability testing sessions with a wide variety of users. These sessions were done in person, remotely via video chat, or using usertesting.com. More than 100 people have participated in these usability sessions with roughly 5-7 participants testing per sprint. These sessions helped the team itertively improve the UI as well as the organization of the form itself.
+**Usability testing:** Throughout development the product and design team conducted regular usability testing sessions with a wide variety of users. These sessions were done in person, remotely via video chat, or using usertesting.com. More than 100 people have participated in these usability sessions with roughly 5-7 participants testing per sprint. These sessions helped the team iteratively improve the UI as well as the organization of the form itself.
 
 *Take a look at an example of usability testing feedback and solution exploration.* (<a href="./docs/usability-example.pdf" target="_blank">Usability findings presentation</a>)
 
-**User acceptance testing (UAT):** In addition to usability testing, UAT testing has been conducted throughout the development process. UAT testing is focused on finding bugs or regressions in the software. This type of testing is done less frequently than usability testing. Issues or bugs found during UAT are captured and tracked in an internal NBIS tracking tool. In 2018 and 2019 OPM and the Army have done a majority of the testing. In the summer of 2019 more agencies are being onboarded to test as part of the full Investigation Management testing process.
+**User acceptance testing (UAT):** In addition to usability testing, UAT testing has been conducted throughout the development process. UAT testing is focused on finding bugs or regressions in the software. This type of testing is done less frequently than usability testing. Issues or bugs found during UAT are captured and tracked in an internal NBIS tracking tool. In 2018 and 2019 OPM and the Army have done a majority of the testing. In the summer of 2019 more agencies are being on-boarded to test as part of the full Investigation Management testing process.
 
 ## Content audit and organization
 
