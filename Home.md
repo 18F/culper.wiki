@@ -6,7 +6,7 @@ NBIS (National Background Investigation System) is responsible for creating a ne
 ## The product
 With over 3.4 million clearance holders between federal and industry employees the background investigation process is a large undertaking. The first step for applicants is to provide detailed personal information which will be used throughout the remainder of the investigation. On average it takes 3 weeks to complete the first step in this process. That is where Culper (as part of eApp) gets involved. This new system was built to accelerate the background investigation process and address the most painful part of the process for applicants, the form.
 
-Culper employed a user-centered design approach leveraging key principles from the <a href="https://playbook.cio.gov/#plays_index_anchor" target="_blank">U.S. Digital Services Playbook</a> and the accessible, open source [https://designsystem.digital.gov/](US Web Design System.) The project team employed agile development methods, ensuring an adaptive process that responded to emergent user needs and changing requirements.
+Culper employed a user-centered design approach leveraging key principles from the <a href="https://playbook.cio.gov/#plays_index_anchor" target="_blank">U.S. Digital Services Playbook</a> and the accessible, open source [US Web Design System](https://designsystem.digital.gov/). The project team employed agile development methods, ensuring an adaptive process that responded to emergent user needs and changing requirements.
 
 **Take a look at our demo video for more details**
 
